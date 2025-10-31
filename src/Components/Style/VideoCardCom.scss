@@ -1,0 +1,36 @@
+.videoSection{
+    width: 50%;
+}
+
+.videoCard{
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.videoCardVid{
+    width: 60%;
+}
+.cardContent{
+    font-size: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.cardContent span{
+    color: #d79d00;
+}
+
+@media (max-width: 992px) {
+    .videoSection{
+        width: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+    .videoSection{
+        width: 100%;
+    }
+}

@@ -1,0 +1,145 @@
+$primary-color: white;
+$link-hover-color: #757575;
+$nav-background: black;
+
+.navbarburger{
+  display: none;
+
+  @media (max-width: 420px) {
+
+
+  .burgermenu{
+    display: block;
+  }
+}
+}
+
+header {
+  width: 100vw;
+  background-color: $nav-background;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navbar {
+  padding: 10px 0;
+  color: $primary-color;
+
+  ul {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0 0 0;
+
+    li {
+      display: inline-block;
+      margin: 0 15px;
+      transition: color 0.3s ease;
+
+      a {
+        color: $primary-color;
+        text-decoration: none;
+        font-size: 1.6em;
+      }
+
+      &:hover {
+        background-color: $link-hover-color;
+        height: 30px;
+      }
+    }
+  }
+}
+
+.logoText {
+  color: $primary-color;
+  font-weight: 700;
+  font-size: 3rem;
+  margin: 20px 0 0 0;
+  padding: 0;
+}
+
+.searchbarH {
+  width: 170px;
+  height: 25px;
+  border-radius: 5px;
+  color: black;
+  background-color: white;
+  margin-top: 25px;
+  margin-right: 100px;
+
+  input {
+    outline: none;
+    border: none;
+    margin: 5px;
+  }
+}
+
+ .burgermenu{
+    display: block;
+  }
+
+  button{
+    background-color: black;
+    border: none;
+    border-radius: 0px;
+    outline: none;
+    display: flex;
+    justify-content: center;
+  }
+
+  .burline{
+    width: 20px;
+    margin: 2px;
+    height: 3px;
+    background-color: white;
+    border-radius: 20px;
+  }
+
+@media (max-width: 420px) {
+  .searchbarH {
+    display: none;
+  }
+
+  .navbar ul li a {
+    font-size: 12px;
+  }
+
+   .logoText {
+    font-size: 1.2rem;
+  }
+
+  .burgermenu{
+    display: block;
+  }
+}
+
+
+
+@media (max-width: 768px) and (min-width: 421px) {
+  .logoText {
+    font-size: 3rem;
+  }
+
+  .navbar ul li a {
+    font-size: 0.9em;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .logoText {
+    font-size: 3rem;
+  }
+
+  .searchbarH {
+    width: 170px;
+    height: 25px;
+    margin-right: 100px;
+  }
+
+  .navbar ul li a {
+    font-size: 1.1em;
+  }
+   .burgermenu{
+    display: none;
+  }
+}

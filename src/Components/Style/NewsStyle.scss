@@ -1,0 +1,60 @@
+.container{
+    width: 1200px;
+    margin: auto;
+}
+
+h1{
+    margin: 80px 0;
+}
+
+.newsCard{
+    width: 100%;
+    margin: 20px;
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid black;
+}
+
+.newsCardContent{
+    padding: 20px;
+}
+
+.newsCardContent p {
+    margin: 20px;
+}
+
+.newsCardContent span {
+    color: #d79d00;
+}
+
+.newsCard img{
+    width: 50%;
+    height: auto;
+    object-fit: cover;
+}
+
+@media (max-width:600px){
+    h1{
+        margin: 30px 0; 
+        font-size: 2rem;
+    }
+
+
+    .newsCard{
+    width: 95%;
+    margin: 20px;
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column-reverse;
+    border: 1px solid black;
+}
+
+.newsCard img{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+}
